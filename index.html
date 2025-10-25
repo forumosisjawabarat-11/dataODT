@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Ketua OSIS Wilayah 11 FOJB</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>FOJB Wilayah 11</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Beranda</a></li>
+                    <li><a href="#registration" class="nav-link">Pendaftaran</a></li>
+                    <li><a href="#info" class="nav-link">Informasi</a></li>
+                    <li><a href="admin.html" class="nav-link admin-btn"><i class="fas fa-user-shield"></i> Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Pengumuman Section -->
+    <section id="announcement" class="announcement-section" style="display: none;">
+        <div class="container">
+            <div class="announcement-content">
+                <i class="fas fa-bullhorn"></i>
+                <p id="announcement-text"></p>
+                <button class="close-announcement" onclick="closeAnnouncement()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Pendaftaran Ketua OSIS</h1>
+                <h2>Wilayah 11 FOJB</h2>
+                <p>Bergabunglah dalam memajukan pendidikan dan kepemimpinan pelajar di wilayah kita</p>
+                <button class="cta-button" onclick="scrollToRegistration()">
+                    <i class="fas fa-user-plus"></i> Daftar Sekarang
+                </button>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-users"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section id="registration" class="registration-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Formulir Pendaftaran</h2>
+                <p>Isi data dengan lengkap dan benar</p>
+            </div>
+            
+            <form id="registrationForm" class="registration-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="namaKetua">
+                            <i class="fas fa-user"></i> Nama Ketua OSIS
+                        </label>
+                        <input type="text" id="namaKetua" name="namaKetua" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="namaSekolah">
+                            <i class="fas fa-school"></i> Nama Sekolah
+                        </label>
+                        <input type="text" id="namaSekolah" name="namaSekolah" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="nomorHP">
+                            <i class="fas fa-phone"></i> Nomor HP
+                        </label>
+                        <input type="tel" id="nomorHP" name="nomorHP" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope"></i> Email
+                        </label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="delegates-section">
+                    <h3><i class="fas fa-users"></i> Nama Delegasi (5 orang)</h3>
+                    <div class="delegates-grid">
+                        <div class="form-group">
+                            <label for="delegasi1">Delegasi 1</label>
+                            <input type="text" id="delegasi1" name="delegasi1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delegasi2">Delegasi 2</label>
+                            <input type="text" id="delegasi2" name="delegasi2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delegasi3">Delegasi 3</label>
+                            <input type="text" id="delegasi3" name="delegasi3" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delegasi4">Delegasi 4</label>
+                            <input type="text" id="delegasi4" name="delegasi4" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delegasi5">Delegasi 5</label>
+                            <input type="text" id="delegasi5" name="delegasi5" required>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Kirim Pendaftaran
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section id="info" class="info-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Informasi Penting</h2>
+            </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Timeline</h3>
+                    <p>Pendaftaran dibuka hingga 31 Desember 2024</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Persyaratan</h3>
+                    <p>Siswa aktif kelas X-XII, memiliki prestasi non-akademik</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Benefit</h3>
+                    <p>Pengembangan leadership, networking, dan sertifikat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 FOJB Wilayah 11. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h3>Pendaftaran Berhasil!</h3>
+            </div>
+            <p>Terima kasih telah mendaftar. Data Anda telah tersimpan.</p>
+            <button onclick="closeModal()" class="modal-btn">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
